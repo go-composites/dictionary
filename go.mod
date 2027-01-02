@@ -3,22 +3,22 @@ module github.com/go-composites/dictionary
 go 1.27.1
 
 require (
-	github.com/go-composites/array v0.0.0-20261216094100-7f94feae20e1
-	github.com/go-composites/boolean v0.0.0-20261214094942-99f49bd84d63
-	github.com/go-composites/error v0.0.0-20261214095210-2914cde48bfc
-	github.com/go-composites/result v0.0.0-20261212114449-994f5bb66531
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.46.0
+	github.com/go-composites/array v0.0.0-20270102022136-a6e21e1e5547
+	github.com/go-composites/boolean v0.0.0-20261231020544-e1cb390d9c18
+	github.com/go-composites/error v0.0.0-20261231020759-fc65f7b317ec
+	github.com/go-composites/result v0.0.0-20261231020934-9d3d1c29941d
+	github.com/onsi/ginkgo/v2 v2.41.2
+	github.com/onsi/gomega v1.47.8
 )
 
 require (
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76 // indirect
-	github.com/go-composites/string v0.0.0-20261129142241-4eec95fd3ecc // indirect
+	github.com/go-composites/string v0.0.0-20261217020558-4b6f4ea7d7e6 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
+	github.com/google/pprof v0.0.0-20261230204839-d7239a2d8d7f // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
